@@ -389,7 +389,7 @@ h1, h2, .section-heading {
 }
 
 .section-heading {
-  font-size: clamp(2rem, 3vw, 3.5rem);
+  font-size: clamp(2rem, 2.8vw, 3.5rem);
   line-height: 1.15;
   color: var(--euphoria-text);
 }
