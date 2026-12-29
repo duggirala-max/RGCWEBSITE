@@ -26,7 +26,9 @@ export const metadata: Metadata = {
     "Gated Community Apartments in Mangalagiri",
     "New Residential Projects in Amaravati",
     "Euphoria Apartments Mangalagiri",
-    "Euphoria Kondapaneni Township"
+    "Euphoria Kondapaneni Township",
+    "Gated Community Flats In Mangalagiri",
+    "2/3BHK Flats For Sale In Mangalagiri"
   ],
 };
 
